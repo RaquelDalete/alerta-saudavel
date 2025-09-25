@@ -28,4 +28,10 @@ Tela inicial:
 ---
 
 ## 🛠 Estrutura do Projeto
-
+📂 pausa-saudavel/
+┣ 📂 img/
+┃ ┗ pausa-saudavel.png
+┣ 📄 index.html
+┣ 🎨 style.css
+┣ ⚙️ script.js
+┗ 📄 README.md
