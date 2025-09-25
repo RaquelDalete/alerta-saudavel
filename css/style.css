@@ -1,0 +1,218 @@
+/* Reset simples */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+
+        #mainPage {
+            background-color: white;
+            color: #244D4D;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 50px;
+        }
+
+        header img {
+            height: 80px;
+            margin-right: 15px;
+        }
+
+        header h1 {
+            font-size: 2em;
+            color: #244D4D;
+        }
+
+        h2 {
+            color: #8FA87C;
+            margin-bottom: 20px;
+        }
+
+        .content1 {
+            max-width: 800px;
+            text-align: center;
+            background-color: #F5F5F5;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        button {
+            margin-top: 20px;
+            padding: 15px 30px;
+            font-size: 1em;
+            border: none;
+            border-radius: 8px;
+            background-color: #8FA87C;
+            color: white;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background-color: #6B7B59;
+        }
+
+        footer {
+            margin-top: auto;
+            padding: 15px;
+            text-align: center;
+            color: #244D4D;
+        }
+
+
+/* Estilos para lembrete.html */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: white;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}
+
+.container {
+  text-align: center;
+  background: #f0f4f8;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  width: 90%;
+  max-width: 420px;
+}
+
+h1 {
+  margin-bottom: 5px;
+  color: #244D4D;
+}
+
+p {
+  margin-top: 0;
+  color: #666;
+}
+
+.input-group,
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+label {
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 4px;
+}
+
+input[type="text"],
+input[type="time"] {
+  padding: 10px;
+  width: 100%;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}
+
+button {
+  margin-top: 10px;
+  padding: 10px 20px;
+  border: none;
+  background-color: #8FA87C;
+  color: white;
+  font-size: 1rem;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #244D4D;
+}
+
+.timer-block {
+  margin-top: 20px;
+}
+
+.timer-block span {
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.info {
+  margin-top: 25px;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+/* Estilo para os checkboxes */
+#daysCheckboxes {
+    color: white;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 5px;
+}
+
+#daysCheckboxes label {
+  background-color: #6B7B59;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  user-select: none;
+}
+
+#daysCheckboxes input[type="checkbox"] {
+  display: none;
+}
+
+#daysCheckboxes input[type="checkbox"]:checked + label {
+  background-color: #8FA87C;
+  color: white;
+  font-weight: 600;
+}
+
+/* Corrige para a estrutura label + input */
+#daysCheckboxes label input[type="checkbox"] {
+  display: inline;
+  margin-right: 4px;
+  display: none;
+}
+
+/* Responsividade */
+@media screen and (max-width: 480px) {
+  .container {
+    padding: 20px;
+  }
+
+  h1 {
+    font-size: 1.5rem;
+  }
+
+  p, label {
+    font-size: 0.95rem;
+  }
+
+  button {
+    font-size: 0.95rem;
+  }
+
+  .timer-block span {
+    font-size: 1.1rem;
+  }
+}
